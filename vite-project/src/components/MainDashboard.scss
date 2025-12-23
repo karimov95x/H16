@@ -1,0 +1,24 @@
+$bg-color: #0f172a;
+$text-title-color: #e5e7eb;
+
+.main-dashboard {
+  background-color: $bg-color;
+  font-family: Arial, sans-serif;
+  padding: 25px;
+  min-height: auto;
+
+  .title {
+    font-size: 25px;
+    font-weight: bold;
+    color: $text-title-color;
+    margin-bottom: 25px;
+  }
+
+  .board {
+    cursor: pointer;
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(59, 130, 246, 0.25);
+    }
+  }
+}
